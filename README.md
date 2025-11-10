@@ -1,2 +1,2 @@
-# 🗂️ code-snippets
+# creative-suite
 コードやメモのストック置き場 
