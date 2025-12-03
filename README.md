@@ -1,2 +1,2 @@
-# ElectronicObserver
+# decomoji
 コードやメモのストック置き場 
