@@ -1,2 +1,2 @@
-# decomoji
+# KoNLPy
 コードやメモのストック置き場 
